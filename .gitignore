@@ -1,0 +1,8 @@
+build/.moc/*
+build/.obj/*
+build/.rcc/*
+build/.qmake.stash
+build/Makefile
+data/*
+git_init.sh
+qMame_proyecto.txt
